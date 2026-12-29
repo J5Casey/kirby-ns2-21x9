@@ -1,0 +1,282 @@
+@nsobid-395FC326C2E5B1651D937074F8CFD75DE63184D9000000000000000000000000
+
+# Kirby NS2 Edition - 21:9 v10: 1920x804 frame + 16:9->21:9 camera aspect hooks + full-screen UI picture widening + HUD at screen edges
+# Use Aspect Ratio: Stretch to Window
+
+@flag print_values
+@flag offset_shift 0x100
+
+@enabled
+0080dd98 C9719C520903A872 // camera init 1 aspect 16/9 -> 2.3889
+008c0b2c C8719C520803A872 // camera init 2 aspect 16/9 -> 2.3889
+0064fbb4 0A86C0F2 // size table A 2560x1440 height 1440 -> 1072
+0064fbb8 8B64C0F2 // size table A 1920x1080 height 1080 -> 804
+0066e278 0886C0F2 // size table B 2560x1440 height 1440 -> 1072
+0066e27c 8964C0F2 // size table B 1920x1080 height 1080 -> 804
+0065e5bc 8864C0F2 // renderer init cfg 1 1920x1080 height 1080 -> 804
+0065e67c 8964C0F2 // renderer init cfg 2 1920x1080 height 1080 -> 804
+0065ef8c 0886C0F2 // renderer init cfg 3 2560x1440 height 1440 -> 1072
+0065efa4 8864C0F2 // renderer init cfg 3 1920x1080 height 1080 -> 804
+0066a62c 08C9C0F2 // dynres max 3840x2160 height 2160 -> 1608
+0066a644 8864C0F2 // dynres base 1920x1080 height 1080 -> 804
+00660ec0 03C9C0F2 // output default 3840x2160 height 2160 -> 1608
+009aaa74 24030000 // output mode table 1920x1080 height -> 804
+009aaa7c 30040000 // output mode table 2560x1440 height -> 1072
+009aaa84 48060000 // output mode table 3840x2160 height -> 1608
+0074dd80 A0CD0694 // SetPerspective: bl aspect cave
+00901400 081140BD // aspect cave
+00901404 29C79152 // aspect cave
+00901408 69FCA772 // aspect cave
+0090140c 3001271E // aspect cave
+00901410 11D5B07E // aspect cave
+00901414 E94D8252 // aspect cave
+00901418 6960A772 // aspect cave
+0090141c 3001271E // aspect cave
+00901420 2022301E // aspect cave
+00901424 8A000054 // aspect cave
+00901428 C9719C52 // aspect cave
+0090142c 0903A872 // aspect cave
+00901430 2801271E // aspect cave
+00901434 C0035FD6 // aspect cave
+0085cb20 48920294 // UI camera aspect: bl cave2
+00901440 6219291E // UI aspect cave
+00901444 28C79152 // UI aspect cave
+00901448 68FCA772 // UI aspect cave
+0090144c 1001271E // UI aspect cave
+00901450 51D4B07E // UI aspect cave
+00901454 E84D8252 // UI aspect cave
+00901458 6860A772 // UI aspect cave
+0090145c 1001271E // UI aspect cave
+00901460 2022301E // UI aspect cave
+00901464 8A000054 // UI aspect cave
+00901468 C8719C52 // UI aspect cave
+0090146c 0803A872 // UI aspect cave
+00901470 0201271E // UI aspect cave
+00901474 C0035FD6 // UI aspect cave
+0072bed0 6C550794 // SetOrtho: bl cave3
+00901480 0005452D // ortho width cave
+00901484 1118211E // ortho width cave
+00901488 29C79152 // ortho width cave
+0090148c 69FCA772 // ortho width cave
+00901490 3001271E // ortho width cave
+00901494 31D6B07E // ortho width cave
+00901498 E94D8252 // ortho width cave
+0090149c 6960A772 // ortho width cave
+009014a0 3001271E // ortho width cave
+009014a4 2022301E // ortho width cave
+009014a8 AA000054 // ortho width cave
+009014ac C9719C52 // ortho width cave
+009014b0 0903A872 // ortho width cave
+009014b4 3001271E // ortho width cave
+009014b8 2008301E // ortho width cave
+009014bc C0035FD6 // ortho width cave
+00854bc4 09CC8652 // camera ctor default ortho m00 2/1920 -> 2/2580 (lo)
+00854bc8 6949A772 // camera ctor default ortho m00 (hi)
+006036e0 78F70B94 // ui2d Scissor: bl cave5
+009014c0 324D452D // scissor layout width cave
+009014c4 551A331E // scissor layout width cave
+009014c8 29C79152 // scissor layout width cave
+009014cc 69FCA772 // scissor layout width cave
+009014d0 3601271E // scissor layout width cave
+009014d4 B5D6B67E // scissor layout width cave
+009014d8 E94D8252 // scissor layout width cave
+009014dc 6960A772 // scissor layout width cave
+009014e0 3601271E // scissor layout width cave
+009014e4 A022361E // scissor layout width cave
+009014e8 AA000054 // scissor layout width cave
+009014ec C9719C52 // scissor layout width cave
+009014f0 0903A872 // scissor layout width cave
+009014f4 3601271E // scissor layout width cave
+009014f8 720A361E // scissor layout width cave
+009014fc C0035FD6 // scissor layout width cave
+006036c0 90F70B94 // ui2d Scissor default path: bl cave6
+00901500 B1C243AD // scissor layout width cave (default path)
+00901504 B518241E // scissor layout width cave (default path)
+00901508 29C79152 // scissor layout width cave (default path)
+0090150c 69FCA772 // scissor layout width cave (default path)
+00901510 3601271E // scissor layout width cave (default path)
+00901514 B5D6B67E // scissor layout width cave (default path)
+00901518 E94D8252 // scissor layout width cave (default path)
+0090151c 6960A772 // scissor layout width cave (default path)
+00901520 3601271E // scissor layout width cave (default path)
+00901524 A022361E // scissor layout width cave (default path)
+00901528 AA000054 // scissor layout width cave (default path)
+0090152c C9719C52 // scissor layout width cave (default path)
+00901530 0903A872 // scissor layout width cave (default path)
+00901534 3601271E // scissor layout width cave (default path)
+00901538 8508361E // scissor layout width cave (default path)
+0090153c C0035FD6 // scissor layout width cave (default path)
+0060203c 41FD0B94 // ui2d Picture full-screen widen: bl cave8 (set w)
+0060206c 4DFD0B94 // ui2d Picture full-screen widen: bl cave8b (restore w)
+00901540 70464A2D // full-screen picture widen cave
+00901544 B0473F2D // full-screen picture widen cave
+00901548 899DA852 // full-screen picture widen cave
+0090154c 3201271E // full-screen picture widen cave
+00901550 0022321E // full-screen picture widen cave
+00901554 8B010054 // full-screen picture widen cave
+00901558 E9A5A852 // full-screen picture widen cave
+0090155c 3301271E // full-screen picture widen cave
+00901560 0022331E // full-screen picture widen cave
+00901564 0A010054 // full-screen picture widen cave
+00901568 8990A852 // full-screen picture widen cave
+0090156c 3201271E // full-screen picture widen cave
+00901570 2022321E // full-screen picture widen cave
+00901574 8B000054 // full-screen picture widen cave
+00901578 721A301E // full-screen picture widen cave
+0090157c 310A321E // full-screen picture widen cave
+00901580 73460A2D // full-screen picture widen cave
+00901584 ABD1F317 // full-screen picture widen cave
+009015a0 B0477F2D // full-screen picture restore cave
+009015a4 70460A2D // full-screen picture restore cave
+009015a8 688A4139 // full-screen picture restore cave
+009015ac C0035FD6 // full-screen picture restore cave
+005fae44 EF190C14 // ui2d CalculateMtx HUD corner groups: b cave10
+00901600 003040BD // HUD corner group shift cave/table
+00901604 0A5840F9 // HUD corner group shift cave/table
+00901608 0B5C40F9 // HUD corner group shift cave/table
+0090160c AC050010 // HUD corner group shift cave/table
+00901610 8D3940A9 // HUD corner group shift cave/table
+00901614 4D0500B4 // HUD corner group shift cave/table
+00901618 8F4141A9 // HUD corner group shift cave/table
+0090161c 4F010F8A // HUD corner group shift cave/table
+00901620 FF010DEB // HUD corner group shift cave/table
+00901624 81040054 // HUD corner group shift cave/table
+00901628 7001108A // HUD corner group shift cave/table
+0090162c 1F020EEB // HUD corner group shift cave/table
+00901630 21040054 // HUD corner group shift cave/table
+00901634 8F2540B9 // HUD corner group shift cave/table
+00901638 6F011036 // HUD corner group shift cave/table
+0090163c 090400B4 // HUD corner group shift cave/table
+00901640 2A2D4BA9 // HUD corner group shift cave/table
+00901644 8D3944A9 // HUD corner group shift cave/table
+00901648 4A010D8A // HUD corner group shift cave/table
+0090164c 6B010E8A // HUD corner group shift cave/table
+00901650 8D3943A9 // HUD corner group shift cave/table
+00901654 5F010DEB // HUD corner group shift cave/table
+00901658 21030054 // HUD corner group shift cave/table
+0090165c 7F010EEB // HUD corner group shift cave/table
+00901660 E1020054 // HUD corner group shift cave/table
+00901664 8F2540B9 // HUD corner group shift cave/table
+00901668 6F010036 // HUD corner group shift cave/table
+0090166c 490200B4 // HUD corner group shift cave/table
+00901670 25194A2D // HUD corner group shift cave/table
+00901674 0F9EA852 // HUD corner group shift cave/table
+00901678 E701271E // HUD corner group shift cave/table
+0090167c A020271E // HUD corner group shift cave/table
+00901680 A1010054 // HUD corner group shift cave/table
+00901684 EF90A852 // HUD corner group shift cave/table
+00901688 E701271E // HUD corner group shift cave/table
+0090168c C020271E // HUD corner group shift cave/table
+00901690 21010054 // HUD corner group shift cave/table
+00901694 8F2540B9 // HUD corner group shift cave/table
+00901698 8F000836 // HUD corner group shift cave/table
+0090169c 872940BD // HUD corner group shift cave/table
+009016a0 0020271E // HUD corner group shift cave/table
+009016a4 8A000054 // HUD corner group shift cave/table
+009016a8 872140BD // HUD corner group shift cave/table
+009016ac 0028271E // HUD corner group shift cave/table
+009016b0 03000014 // HUD corner group shift cave/table
+009016b4 8C410191 // HUD corner group shift cave/table
+009016b8 D6FFFF17 // HUD corner group shift cave/table
+009016bc E3E5F317 // HUD corner group shift cave/table
+009016c0 4E5F546F // HUD corner group shift cave/table
+009016c4 704C0000 // HUD corner group shift cave/table
+009016c8 00000000 // HUD corner group shift cave/table
+009016cc 00000000 // HUD corner group shift cave/table
+009016d0 FFFFFFFF // HUD corner group shift cave/table
+009016d4 FFFFFF00 // HUD corner group shift cave/table
+009016d8 00000000 // HUD corner group shift cave/table
+009016dc 00000000 // HUD corner group shift cave/table
+009016e0 0000A5C3 // HUD corner group shift cave/table
+009016e4 03000000 // HUD corner group shift cave/table
+009016e8 0000FAC3 // HUD corner group shift cave/table
+009016ec 00000000 // HUD corner group shift cave/table
+009016f0 00000000 // HUD corner group shift cave/table
+009016f4 00000000 // HUD corner group shift cave/table
+009016f8 00000000 // HUD corner group shift cave/table
+009016fc 00000000 // HUD corner group shift cave/table
+00901700 00000000 // HUD corner group shift cave/table
+00901704 00000000 // HUD corner group shift cave/table
+00901708 00000000 // HUD corner group shift cave/table
+0090170c 00000000 // HUD corner group shift cave/table
+00901710 4E5F546F // HUD corner group shift cave/table
+00901714 70520000 // HUD corner group shift cave/table
+00901718 00000000 // HUD corner group shift cave/table
+0090171c 00000000 // HUD corner group shift cave/table
+00901720 FFFFFFFF // HUD corner group shift cave/table
+00901724 FFFFFF00 // HUD corner group shift cave/table
+00901728 00000000 // HUD corner group shift cave/table
+0090172c 00000000 // HUD corner group shift cave/table
+00901730 0000A543 // HUD corner group shift cave/table
+00901734 01000000 // HUD corner group shift cave/table
+00901738 00000000 // HUD corner group shift cave/table
+0090173c 00000000 // HUD corner group shift cave/table
+00901740 00000000 // HUD corner group shift cave/table
+00901744 00000000 // HUD corner group shift cave/table
+00901748 00000000 // HUD corner group shift cave/table
+0090174c 00000000 // HUD corner group shift cave/table
+00901750 00000000 // HUD corner group shift cave/table
+00901754 00000000 // HUD corner group shift cave/table
+00901758 00000000 // HUD corner group shift cave/table
+0090175c 00000000 // HUD corner group shift cave/table
+00901760 4C5F4C65 // HUD corner group shift cave/table
+00901764 6674426F // HUD corner group shift cave/table
+00901768 74746F6D // HUD corner group shift cave/table
+0090176c 53657400 // HUD corner group shift cave/table
+00901770 FFFFFFFF // HUD corner group shift cave/table
+00901774 FFFFFFFF // HUD corner group shift cave/table
+00901778 FFFFFFFF // HUD corner group shift cave/table
+0090177c FFFFFFFF // HUD corner group shift cave/table
+00901780 0000A5C3 // HUD corner group shift cave/table
+00901784 04000000 // HUD corner group shift cave/table
+00901788 00000000 // HUD corner group shift cave/table
+0090178c 00000000 // HUD corner group shift cave/table
+00901790 4E5F426F // HUD corner group shift cave/table
+00901794 74746F6D // HUD corner group shift cave/table
+00901798 4368616E // HUD corner group shift cave/table
+0090179c 67650000 // HUD corner group shift cave/table
+009017a0 FFFFFFFF // HUD corner group shift cave/table
+009017a4 FFFFFFFF // HUD corner group shift cave/table
+009017a8 FFFFFFFF // HUD corner group shift cave/table
+009017ac FFFFFF00 // HUD corner group shift cave/table
+009017b0 4C5F4172 // HUD corner group shift cave/table
+009017b4 65614E61 // HUD corner group shift cave/table
+009017b8 6D650000 // HUD corner group shift cave/table
+009017bc 00000000 // HUD corner group shift cave/table
+009017c0 FFFFFFFF // HUD corner group shift cave/table
+009017c4 FFFFFFFF // HUD corner group shift cave/table
+009017c8 FFFFFF00 // HUD corner group shift cave/table
+009017cc 00000000 // HUD corner group shift cave/table
+009017d0 0000A543 // HUD corner group shift cave/table
+009017d4 04000000 // HUD corner group shift cave/table
+009017d8 00000000 // HUD corner group shift cave/table
+009017dc 00000000 // HUD corner group shift cave/table
+009017e0 4E5F4172 // HUD corner group shift cave/table
+009017e4 65614E61 // HUD corner group shift cave/table
+009017e8 6D654368 // HUD corner group shift cave/table
+009017ec 616E6765 // HUD corner group shift cave/table
+009017f0 FFFFFFFF // HUD corner group shift cave/table
+009017f4 FFFFFFFF // HUD corner group shift cave/table
+009017f8 FFFFFFFF // HUD corner group shift cave/table
+009017fc FFFFFFFF // HUD corner group shift cave/table
+00901800 00000000 // HUD corner group shift cave/table
+00901804 00000000 // HUD corner group shift cave/table
+00901808 00000000 // HUD corner group shift cave/table
+0090180c 00000000 // HUD corner group shift cave/table
+00901810 00000000 // HUD corner group shift cave/table
+00901814 00000000 // HUD corner group shift cave/table
+00901818 00000000 // HUD corner group shift cave/table
+0090181c 00000000 // HUD corner group shift cave/table
+00901820 00000000 // HUD corner group shift cave/table
+00901824 00000000 // HUD corner group shift cave/table
+00901828 00000000 // HUD corner group shift cave/table
+0090182c 00000000 // HUD corner group shift cave/table
+00901830 00000000 // HUD corner group shift cave/table
+00901834 00000000 // HUD corner group shift cave/table
+00901838 00000000 // HUD corner group shift cave/table
+0090183c 00000000 // HUD corner group shift cave/table
+00901840 00000000 // HUD corner group shift cave/table
+00901844 00000000 // HUD corner group shift cave/table
+00901848 00000000 // HUD corner group shift cave/table
+0090184c 00000000 // HUD corner group shift cave/table
+@stop
